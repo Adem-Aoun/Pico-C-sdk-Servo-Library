@@ -43,7 +43,6 @@ typedef struct {
     absolute_time_t last_update;
 } servo_t;
 
-// FIXED: Made these extern declarations instead of definitions
 extern servo_t servos[MAX_SERVOS];
 extern bool driver_initialized;
 
@@ -70,7 +69,7 @@ void servo_print_all_status(void);
 void servo_demo_sweep(int servo_id);
 void servo_demo_smooth_movement(int servo_id);
 
-// Helper functions - REMOVED static from header (can't have static in header)
+// Helper functions
 uint angle_to_pulse_width(int servo_id, float angle);
 
 #endif

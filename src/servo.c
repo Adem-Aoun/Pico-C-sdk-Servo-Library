@@ -147,7 +147,6 @@ bool servo_write_angle(int servo_id, float angle) {
     
     // Update current angle
     servos[servo_id].current_angle = angle;
-    servos[servo_id].target_angle = angle;
     
     return true;
 }
